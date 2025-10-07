@@ -38,7 +38,7 @@ jobs:
         run: |
           sudo apt-get update && apt-get purge needrestart -y && sudo apt-get upgrade -y
           sudo apt-get install -y build-essential gcc-aarch64-linux-gnu bison \
-          qemu-user-static qemu-system-arm u-boot-tools binfmt-support \
+          qemu-user-static libelf-dev qemu-system-arm u-boot-tools binfmt-support \
           debootstrap flex libssl-dev bc rsync kmod cpio xz-utils fakeroot parted \
           udev dosfstools uuid-runtime git-lfs device-tree-compiler python3 \
           python-is-python3 fdisk bc debhelper python3-pyelftools python3-setuptools \
@@ -86,7 +86,7 @@ jobs:
         run: |
           sudo apt-get update && apt-get purge needrestart -y && sudo apt-get upgrade -y
           sudo apt-get install -y build-essential gcc-aarch64-linux-gnu bison \
-          qemu-user-static qemu-system-arm u-boot-tools binfmt-support \
+          qemu-user-static libelf-dev qemu-system-arm u-boot-tools binfmt-support \
           debootstrap flex libssl-dev bc rsync kmod cpio xz-utils fakeroot parted \
           udev dosfstools uuid-runtime git-lfs device-tree-compiler python3 \
           python-is-python3 fdisk bc debhelper python3-pyelftools python3-setuptools \
@@ -140,7 +140,7 @@ jobs:
         run: |
           sudo apt-get update && apt-get purge needrestart -y && sudo apt-get upgrade -y
           sudo apt-get install -y build-essential gcc-aarch64-linux-gnu bison \
-          qemu-user-static qemu-system-arm u-boot-tools binfmt-support \
+          qemu-user-static libelf-dev qemu-system-arm u-boot-tools binfmt-support \
           debootstrap flex libssl-dev bc rsync kmod cpio xz-utils fakeroot parted \
           udev dosfstools uuid-runtime git-lfs device-tree-compiler python3 \
           python-is-python3 fdisk bc debhelper python3-pyelftools python3-setuptools \
